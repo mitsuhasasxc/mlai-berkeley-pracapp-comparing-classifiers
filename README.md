@@ -10,7 +10,8 @@ A Portuguese bank ran telephone marketing campaigns to promote term deposit subs
 
 ## Dataset
 
-[UCI Machine Learning Repository - Bank Marketing](https://archive.ics.uci.edu/ml/datasets/bank+marketing) (`bank-additional-full.csv`): 41,188 records with 20 input features covering client demographics, campaign contact details, and socioeconomic indicators. The data spans 17 campaigns from May 2008 to November 2010.
+**UCI Machine Learning Repository - Bank Marketing: bank-additional-full.csv **
+41,188 records with 20 input features covering client demographics, campaign contact details, and socioeconomic indicators. The data spans 17 campaigns from May 2008 to November 2010.
 
 ## Approach
 
@@ -46,21 +47,3 @@ Four classifiers were compared with default settings (baseline), then tuned via 
 - Test ensemble methods (Random Forest, XGBoost) for potential performance gains.
 - Apply SMOTE or threshold tuning to improve recall on the minority class.
 - Engineer interaction features and deploy in an A/B test pilot.
-
-## Repository Structure
-
-```
-├── README.md
-├── prompt_III.ipynb                          # Full analysis notebook (executed)
-└── data/
-    └── bank-additional/
-        └── bank-additional-full.csv          # Dataset
-```
-
-## Jupyter Notebook
-
-[View the notebook →](prompt_III.ipynb)
-
----
-
-*Data source: [Moro et al., 2014] S. Moro, P. Cortez and P. Rita. A Data-Driven Approach to Predict the Success of Bank Telemarketing. Decision Support Systems, Elsevier, 62:22-31, June 2014.*
