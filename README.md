@@ -16,7 +16,14 @@ A Portuguese bank ran telephone marketing campaigns to promote term deposit subs
 
 ## Approach
 
-Four classifiers were compared with default settings (baseline), then tuned via GridSearchCV:
+Four classifiers were compared with default settings (baseline), then tuned.
+Metrics Used
+Each model was evaluated using:
+
+Accuracy – overall correctness
+ROC‑AUC – ability to distinguish classes
+F1 Score – balance between precision and recall
+Δ (Delta) – improvement after tuning
 
 | Model | Tuned ROC-AUC | Tuned F1-Score | Key Strength |
 |---|---|---|---|
@@ -27,24 +34,21 @@ Four classifiers were compared with default settings (baseline), then tuned via 
 
 **Evaluation metric choice:** Because the dataset is heavily imbalanced (~88.7% "no" vs. ~11.3% "yes"), accuracy alone is misleading. We prioritize **ROC-AUC** and **F1-score** to properly evaluate minority-class performance.
 
-## Key Findings
+## Primary Recommendation: Decision Tree
+### Recommend the Decision Tree when the goal is:
+- Maximizing tuned performance
+- Leveraging interpretability
+- Demonstrating clear improvements across metrics
 
-1. **Logistic Regression is the recommended model** - highest ROC-AUC and F1 with fast training and full coefficient interpretability.
-2. **Economic indicators are the strongest predictors** - Euribor 3-month rate, employment variation rate, and number of employees dominate feature importance.
-3. **Previous campaign success (`poutcome = success`)** is the single most powerful client-level predictor.
-4. **Contact method matters** - cellular contacts outperform telephone.
-5. **Over-contacting hurts** - more than 2–3 calls per campaign show diminishing returns.
+### Alternative Recommendation: Logistic Regression
+Recommend Logistic Regression when the goal is:
+- Stability and reliability
+- Strong interpretability
+- Improved minority‑class detection (F1 improved by +0.1274)
 
-## Recommendations
-
-- Deploy Logistic Regression as the primary scoring model for campaign targeting.
-- Prioritize re-engaging previously successful clients.
-- Schedule campaigns during favorable economic conditions (low Euribor rates).
-- Cap contact attempts at 2–3 per client per campaign.
-- Focus seasonal efforts on March, September, October, and December.
-
-## Next Steps
-
-- Test ensemble methods (Random Forest, XGBoost) for potential performance gains.
-- Apply SMOTE or threshold tuning to improve recall on the minority class.
-- Engineer interaction features and deploy in an A/B test pilot.
+## Final Summary
+- Best baseline model: Linear SVM
+- Best tuned model: Decision Tree
+- Recommended model:
+- Decision Tree for performance and interpretability
+- Logistic Regression for stability and minority‑class performance
