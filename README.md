@@ -10,7 +10,8 @@ A Portuguese bank ran telephone marketing campaigns to promote term deposit subs
 
 ## Dataset
 
-**UCI Machine Learning Repository - Bank Marketing: bank-additional-full.csv **
+**UCI Machine Learning Repository - Bank Marketing: bank-additional-full.csv**
+
 41,188 records with 20 input features covering client demographics, campaign contact details, and socioeconomic indicators. The data spans 17 campaigns from May 2008 to November 2010.
 
 ## Approach
