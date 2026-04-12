@@ -17,7 +17,9 @@ A Portuguese bank ran telephone marketing campaigns to promote term deposit subs
 ## Approach
 
 Four classifiers were compared with default settings (baseline), then tuned.
+
 Metrics Used
+
 Each model was evaluated using:
 
 Accuracy – overall correctness
