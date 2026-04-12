@@ -22,10 +22,10 @@ Metrics Used
 
 Each model was evaluated using:
 
-Accuracy – overall correctness
-ROC‑AUC – ability to distinguish classes
-F1 Score – balance between precision and recall
-Δ (Delta) – improvement after tuning
+- Accuracy – overall correctness
+- ROC‑AUC – ability to distinguish classes
+- F1 Score – balance between precision and recall
+- Δ (Delta) – improvement after tuning
 
 | Model | Tuned ROC-AUC | Tuned F1-Score | Key Strength |
 |---|---|---|---|
