@@ -50,5 +50,5 @@ Recommend Logistic Regression when the goal is:
 - Best baseline model: Linear SVM
 - Best tuned model: Decision Tree
 - Recommended model:
--- Decision Tree for performance and interpretability
--- Logistic Regression for stability and minority‑class performance
+  - Decision Tree for performance and interpretability
+  - Logistic Regression for stability and minority‑class performance
